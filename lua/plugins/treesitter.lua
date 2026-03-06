@@ -1,14 +1,13 @@
 -- treesitter
 return {
-  {
-    'nvim-treesitter/nvim-treesitter',
-    build = ':TSUpdate',
-    event = 'BufReadPost',
-    opts = {
-      ensure_installed = { 'lua', 'python', 'latex' },
-      highlight = { enable = true },
-    },
-  },
+  'nvim-treesitter/nvim-treesitter',
+  build = ':TSUpdate',
+  config = function()
+    require('nvim-treesitter.config').setup {
+      ensure_installed = { 'python, lua, latex' },
+      highlight = {
+        enable = true,
+      },
+    }
+  end,
 }
-
--- vim: ts=2 sts=2 sw=2 et

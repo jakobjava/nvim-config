@@ -1,10 +1,6 @@
 -- which-key.nvim
 return {
-  {
-    'folke/which-key.nvim',
-    event = 'VimEnter',
-    opts = {},
-  },
+  'folke/which-key.nvim',
+  event = 'VimEnter',
+  opts = {},
 }
-
--- vim: ts=2 sts=2 sw=2 et
