@@ -18,6 +18,7 @@ return {
         'lua-language-server',
         'stylua',
         'texlab',
+        'clangd',
       },
     }
 
@@ -26,7 +27,7 @@ return {
     local capabilities = blink.get_lsp_capabilities()
 
     -- Configure servers (Neovim 0.11+ API)
-    local servers = { 'pyright', 'lua_ls', 'texlab' }
+    local servers = { 'pyright', 'lua_ls', 'texlab', 'clangd' }
 
     for _, name in ipairs(servers) do
       vim.lsp.config(name, {
